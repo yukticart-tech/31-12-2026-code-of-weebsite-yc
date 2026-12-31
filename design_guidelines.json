@@ -1,0 +1,266 @@
+{
+  "project_name": "YuktiCart - Targeted UI, Mobile Layout, Search, Content, Admin & Transition Updates",
+  "app_type": "hybrid_fullstack",
+  "design_archetype": "ORGANIC & WARM EDITORIAL FINTECH",
+  "primary_theme": {
+    "mode": "light_first_with_dark_toggle",
+    "background_light": "#FAF6F1",
+    "background_dark": "#0D1524",
+    "card_light": "#FFFFFF",
+    "card_dark": "#141E31",
+    "ink_dark": "#172536",
+    "ink_light": "#F1F5F9",
+    "text_body": "#475569",
+    "text_muted": "#64748B",
+    "accent_primary": "#F7B282",
+    "accent_hover": "#F2A06A",
+    "emerald_cashback": "#2E936A",
+    "emerald_bg": "#E8F5EF",
+    "border_light": "#E2DDD6",
+    "border_dark": "#2A3A54",
+    "highlight_peach": "#FFF4EA"
+  },
+  "typography": {
+    "font_display": "'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif",
+    "font_sub": "'Book Antiqua', 'Palatino Linotype', Palatino, Georgia, serif",
+    "font_body": "'Roboto', system-ui, -apple-system, sans-serif",
+    "font_logo": "'Poppins', 'Plus Jakarta Sans', sans-serif",
+    "font_receipt": "'Courier Prime', 'Roboto Mono', monospace",
+    "headline_rules": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#172536]",
+      "subsection_h3": "text-xl sm:text-2xl font-bold text-[#172536]",
+      "card_title_h4": "text-base sm:text-lg font-bold text-[#172536]",
+      "overline_eyebrow": "text-xs font-bold uppercase tracking-[0.2em] text-[#2E936A]"
+    }
+  },
+  "colors": {
+    "brand_palette": {
+      "navy_primary": "#172536",
+      "navy_hover": "#22364d",
+      "cream_canvas": "#FAF6F1",
+      "peach_accent": "#F7B282",
+      "peach_hover": "#F2A06A",
+      "emerald_green": "#2E936A",
+      "emerald_mint_bg": "#E8F5EF",
+      "amber_copper": "#A0552B",
+      "warm_sand_border": "#E2DDD6",
+      "charcoal_body": "#475569",
+      "slate_muted": "#64748B",
+      "light_slate": "#94A3B8"
+    },
+    "dark_mode_overrides": {
+      "page_bg": "#0D1524",
+      "card_bg": "#141E31",
+      "surface_soft": "#1B2840",
+      "border": "#2A3A54",
+      "text_heading": "#F1F5F9",
+      "text_body": "#CBD5E1",
+      "text_muted": "#A3B1C6",
+      "accent_peach": "#F7B282"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-md bg-white/90 dark:bg-[#141E31]/90 border border-[#E2DDD6] dark:border-[#2A3A54] shadow-[0_8px_30px_rgba(23,37,54,0.07)]",
+    "receipt_straight": "Clean un-tilted desk receipt illustration with sharp dashed dividing lines, crisp barcode, double-ring seal stamp, and authentic jagged tear edges",
+    "badges": "rounded-full px-3 py-1 text-xs font-bold tracking-wider",
+    "button_pills": "rounded-full font-semibold transition-all duration-200 active:scale-[0.98]",
+    "card_shadow": "border border-[#E2DDD6] dark:border-[#2A3A54] shadow-[0_4px_20px_-4px_rgba(23,37,54,0.05)] hover:shadow-[0_16px_36px_-12px_rgba(23,37,54,0.18)]"
+  },
+  "image_urls": [
+    {
+      "category": "Customer Support & Help Centre",
+      "description": "Friendly professional customer service team with headsets in a modern bright workspace",
+      "url": "https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxjdXN0b21lciUyMHN1cHBvcnQlMjBmcmllbmRseSUyMGFnZW50fGVufDB8fHx8MTc5ODQzMDU5Mnww&ixlib=rb-4.1.0&q=85",
+      "target_component": "HelpCentrePage / ContactPage / ReportIssuePage"
+    },
+    {
+      "category": "Customer Support Representative",
+      "description": "Smiling customer support agent ready to assist with cashback inquiries and tickets",
+      "url": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHxjdXN0b21lciUyMHN1cHBvcnQlMjBmcmllbmRseSUyMGFnZW50fGVufDB8fHx8MTc5ODQzMDU5Mnww&ixlib=rb-4.1.0&q=85",
+      "target_component": "ContactUsPage / SupportTicketModal"
+    },
+    {
+      "category": "About Us & Shopping Savings",
+      "description": "Delighted female shopper with shopping bags checking live savings on smartphone",
+      "url": "https://images.unsplash.com/photo-1758520387491-f370ae7a1122?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwyfHxoYXBweSUyMHNob3BwZXIlMjBzaG9wcGluZyUyMGJhZ3MlMjBwaG9uZXxlbnwwfHx8fDE3OTg0MzA1OTh8MA&ixlib=rb-4.1.0&q=85",
+      "target_component": "AboutUsPage / HeroIllustration / WhyYuktiCart"
+    },
+    {
+      "category": "About Us Story",
+      "description": "Two modern Indian shoppers discovering smart stackable gift cards and cashback",
+      "url": "https://images.unsplash.com/photo-1758525224746-027913c929e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHNob3BwZXIlMjBzaG9wcGluZyUyMGJhZ3MlMjBwaG9uZXxlbnwwfHx8fDE3OTg0MzA1OTh8MA&ixlib=rb-4.1.0&q=85",
+      "target_component": "AboutUsPage / OurMission"
+    }
+  ],
+  "feature_requirements": {
+    "1_navigation_and_mobile_header": {
+      "summary": "Mobile CashKaro-style header + uncluttered desktop navbar with live brand search suggestions",
+      "desktop_layout": "Top-4 floating pill navbar preserved with Logo on left, desktop search or search icon with dropdown, clean nav links (Brands, Categories, Reviews), ThemeToggle, Wallet link, and AccountButton.",
+      "mobile_layout": "Single clean top header row (fixed top-0 inset-x-0 w-full rounded-none border-b border-[#E2DDD6] bg-white/95 dark:bg-[#141E31]/95 px-4 py-2.5 z-50). YuktiCart logo cleanly left-aligned without bulky pill wrapper. Quick search trigger or integrated search bar directly visible with search icon and placeholder 'Search Flipkart, Myntra, Amazon...'. Live suggestion dropdown showing matching brand logos, names, offer badges (e.g. '8% GC + 4.5% CB'), and click-to-navigate. Zero horizontal overflow (`overflow-x-hidden` on body & mobile wrappers).",
+      "mobile_spacing_rhythm": "Ensure 12px-16px horizontal screen padding on mobile, cards sized neatly in 2-column grids with tight 12px gaps, no oversized elements breaking screen boundary."
+    },
+    "2_hero_and_disbursement_panel": {
+      "hero_layout_updates": {
+        "heading_shift": "Shift H1 'We do the math; You keep the savings' and subheadline slightly upward by reducing top padding on hero content wrapper (e.g. pt-28 lg:pt-36 instead of pt-40). Keep 'How it works' button in its current position with smooth scroll behavior.",
+        "receipt_desktop": "Straighten the receipt on desktop. Remove `rotate-[3deg]` and `hover:rotate-[1deg]` tilt styles in `Hero.jsx` and `SavingsReceipt.jsx`. Keep it clean, vertical, and crisp.",
+        "receipt_mobile": "Completely remove / hide the receipt illustration on mobile viewports using `hidden lg:block` on the receipt column wrapper `#region-receipt`."
+      },
+      "disbursement_panel": {
+        "placement": "Placed directly below hero content (or as the grounding footer bar of the hero section)",
+        "visual_style": "High-trust live ticker / disbursement card with subtle border border-white/10 bg-white/5 backdrop-blur-md rounded-2xl p-4 sm:p-6 text-white grid grid-cols-1 sm:grid-cols-3 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-white/10",
+        "metric_1_cashback": {
+          "label": "Total Cashback Disbursed",
+          "default_fallback": "₹2,29,310+",
+          "admin_editable": true,
+          "admin_key": "cashback_disbursed_total",
+          "animation": "Count-up animation on frontend that rolls smoothly up to the configured value on page load",
+          "update_rule": "Refreshes at midnight with timestamp 'Updated today at midnight · Direct Bank / UPI Transfer'"
+        },
+        "metric_2_giftcards": {
+          "label": "Gift Cards Sold So Far",
+          "default_fallback": "Updating Shortly",
+          "admin_editable": true,
+          "admin_key": "gift_cards_sold_total",
+          "display_rule": "Shows 'Updating Shortly' badge until updated by admin in admin settings panel."
+        },
+        "metric_3_payout_guarantee": {
+          "label": "Payout Guarantee",
+          "value": "100% Direct Bank / UPI",
+          "subtext": "Direct bank/wallet payout flow with transparent ledger tracking"
+        }
+      }
+    },
+    "3_how_it_works_2d_diagram": {
+      "current_issue": "Previous implementation used 3D tilt (rotateX(46deg)) with intersecting or partial circles that caused visual confusion.",
+      "redesign": "Rebuild in pure clean 2D format. Complete concentric circular orbital track (outer circle `r=44`, inner circle `r=32`, no overlapping or intersecting lines). Consistent circular spacing. 5 interactive step nodes arranged at angles 0°, 72°, 144°, 216°, 288° (or standard clock positions). Smooth pulsing step marker, central coin showing active step number with icon and label. Step list on right allows click/hover to sync with orbital nodes. Smooth 2D rotation or orbit dot animation respecting `prefers-reduced-motion`."
+    },
+    "4_brands_showcase_and_admin_crud": {
+      "brands_showcase_cards": {
+        "logo_container": "In `BrandCard` / `GiftCardArt`, replace small square inside rectangle. The brand logo or brand art must occupy the full logo container box cleanly with a dedicated subtle 1px border (`border border-[#E2DDD6] dark:border-[#2A3A54] bg-white rounded-2xl p-3`). Ensure `object-contain` or `object-cover` without awkward padding gaps."
+      },
+      "admin_crud": {
+        "brand_operations": "Full Add Brand (modal/drawer with name, slug, category, gift card %, cashback %, stackable, active, featured, image, trackier link, etc.), Edit Brand (all fields with instant preview), and Delete Brand (with confirmation dialog and soft-delete/hard-delete wired to backend).",
+        "image_dimensions_guide": "Display explicit recommended image dimensions in pixels across ALL admin upload sections:",
+        "dimension_specifications": {
+          "brand_gift_card_art": "1600 × 900 px (16:9 aspect ratio) · Fills brand card edge-to-edge",
+          "brand_logo": "400 × 400 px (1:1 square) · Clean SVG or PNG with transparent/white background",
+          "category_tile": "800 × 600 px (4:3 aspect ratio) · Sharp lifestyle or product category image",
+          "hero_banner": "1920 × 1080 px (16:9 aspect ratio) · High resolution backdrop under 2 MB",
+          "spotlight_card": "1200 × 500 px (2.4:1 banner) or 600 × 400 px · Partner deal visuals",
+          "why_we_built": "1200 × 800 px (3:2 aspect ratio) · Story illustration"
+        }
+      }
+    },
+    "5_footer_pages_and_support_tickets": {
+      "pages_to_wire": {
+        "about_us": "/about - Our Mission, The Problem with Coupon Chaos, How YuktiCart Saves Every Rupee, Core Team & Credibility",
+        "contact_us": "/contact - Support Ticket Form (Name, Email/Phone, Subject, Order ID, Message), Direct WhatsApp support button, Official support email `support@yukticart.com`, Expected turnaround time (2-4 hours)",
+        "help_centre": "/help - Searchable help topics: How Cashback Works, Missing Cashback, Gift Card Redemption, Wallet Payouts",
+        "faqs": "/faqs - Accordion with real answers to top questions (stacking, payout minimums, tracking duration, gift card delivery)",
+        "report_issue": "/report-issue - Fast ticket creation form with categories: 'Cashback Not Tracked', 'Gift Card Issue', 'Withdrawal Delay', 'Account Help', with file/screenshot upload note and instant ticket reference ID",
+        "legal_pages": {
+          "terms_of_use": "/policies/terms",
+          "privacy_policy": "/policies/privacy",
+          "cashback_terms": "/policies/cashback-terms",
+          "giftcard_terms": "/policies/gift-card-terms",
+          "refund_cancellation": "/policies/refund-cancellation"
+        }
+      },
+      "admin_support_management": {
+        "feature": "Admin panel tab 'Support Tickets' allowing view, search, filtering by status (Open, In Progress, Resolved), replying/updating status, and exporting tickets."
+      },
+      "whatsapp_integration": "Prominent WhatsApp support option on Contact Us and Report an Issue pages (`https://wa.me/919999999999?text=Hi%20YuktiCart%20Support`)."
+    },
+    "6_breadcrumbs_and_redirect_screen": {
+      "breadcrumbs": {
+        "implementation": "Clean, accessible Breadcrumb bar on secondary pages (Home > Brands > Myntra, Home > Help Centre, Home > Policies > Terms). Uses standard Shadcn Breadcrumb primitives with `data-testid` attributes (`breadcrumb-item-home`, `breadcrumb-item-parent`, `breadcrumb-item-current`)."
+      },
+      "transition_screen": {
+        "route": "/go/:slug (RedirectScreen.jsx)",
+        "logo_contrast": "Ensure high visual contrast and distinct styling between the YuktiCart Logo (brand badge in crisp white circle with gold/emerald ring) and Brand Logo (prominent brand circle with distinct glowing border).",
+        "redirect_heading": "'You are being redirected to <Brand Name>' with animated pulse and directional arrow.",
+        "cashkaro_notice": {
+          "container": "bg-white/[0.08] border border-white/15 rounded-2xl p-4 sm:p-5 text-left text-xs sm:text-sm space-y-2 mt-6",
+          "timeframe_notice": "Please expect cashback to be added to your wallet/account in <configured_timeframe> (defaults to '48 hours - 72 hours', configurable via admin settings).",
+          "standard_shopping_notice": "Please shop normally; further cashback / gift card benefits will be tracked and available in due course.",
+          "compliance_tips": "Clear 4-6 bullet safety tips (Stay in this tab, Don't apply external coupon codes, Keep cart empty before click)."
+        }
+      }
+    }
+  },
+  "component_path": {
+    "navbar": "/app/frontend/src/components/yc/Navbar.jsx",
+    "mobile_search_bar": "/app/frontend/src/components/yc/MobileSearchHeader.jsx",
+    "hero": "/app/frontend/src/components/yc/Hero.jsx",
+    "disbursement_panel": "/app/frontend/src/components/yc/DisbursementPanel.jsx",
+    "savings_receipt": "/app/frontend/src/components/yc/SavingsReceipt.jsx",
+    "how_it_works": "/app/frontend/src/components/yc/HowYuktiCartWorks.jsx",
+    "brands_showcase": "/app/frontend/src/components/yc/BrandsShowcase.jsx",
+    "gift_card_art": "/app/frontend/src/components/yc/GiftCardArt.jsx",
+    "brand_suggestions": "/app/frontend/src/components/yc/BrandSuggestions.jsx",
+    "redirect_screen": "/app/frontend/src/components/yc/RedirectScreen.jsx",
+    "breadcrumbs": "/app/frontend/src/components/yc/Breadcrumbs.jsx",
+    "footer": "/app/frontend/src/components/yc/Footer.jsx",
+    "about_page": "/app/frontend/src/pages/AboutPage.jsx",
+    "contact_page": "/app/frontend/src/pages/ContactPage.jsx",
+    "help_page": "/app/frontend/src/pages/HelpCentrePage.jsx",
+    "faqs_page": "/app/frontend/src/pages/FaqsPage.jsx",
+    "report_issue_page": "/app/frontend/src/pages/ReportIssuePage.jsx",
+    "admin_brands": "/app/frontend/src/components/admin/BrandsAdmin.jsx",
+    "admin_support_tickets": "/app/frontend/src/components/admin/SupportTicketsAdmin.jsx",
+    "admin_disbursement": "/app/frontend/src/components/admin/DisbursementAdmin.jsx",
+    "admin_media_upload": "/app/frontend/src/components/admin/MediaUploadField.jsx",
+    "backend_server": "/app/backend/server.py",
+    "backend_catalog": "/app/backend/catalog.py"
+  },
+  "grids": {
+    "brands_showcase_grid": "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4",
+    "support_card_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6",
+    "disbursement_stats_grid": "grid grid-cols-1 sm:grid-cols-3 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-white/10"
+  },
+  "layouts": {
+    "mobile_container": "w-full max-w-full px-4 sm:px-6 overflow-x-hidden",
+    "desktop_container": "mx-auto max-w-7xl px-5 sm:px-8",
+    "page_header_padding": "pt-28 pb-14 sm:pt-36 sm:pb-20"
+  },
+  "motion": {
+    "framer_motion_presence": "Use AnimatePresence for search suggestion dropdowns and modal transitions",
+    "count_up_effect": "Count-up increment animation using requestAnimationFrame or Framer Motion for the disbursement counter",
+    "reduced_motion": "Wrap all loops and floating effects with `useReducedMotion()` to respect user accessibility preferences",
+    "transitions": "Use specific properties: `transition: transform 0.2s ease, opacity 0.2s ease` (NEVER `transition: all`)"
+  },
+  "accessibility": {
+    "contrast_ratio": "Minimum 4.5:1 for body text (#475569 on #FAF6F1 = 4.8:1, #172536 on #FAF6F1 = 12.8:1)",
+    "data_testid_convention": "All interactive elements MUST include kebab-case role-based data-testid (e.g. data-testid='nav-search-input', data-testid='disbursement-cashback-total', data-testid='how-it-works-step-1', data-testid='brand-card-flipkart')",
+    "screen_readers": "Aria labels on icon buttons (`aria-label='Search brands'`), `role='listbox'` on suggestions, `role='dialog'` on modal overlays"
+  },
+  "instructions_to_main_agent": [
+    "Preserve existing fonts ('Bricolage Grotesque', 'Book Antiqua', 'Roboto') and core brand colors (#FAF6F1, #172536, #F7B282, #2E936A, #E2DDD6).",
+    "In Navbar.jsx, create a clean responsive CashKaro-style mobile header layout that integrates a crisp live brand search input and suggestions list, eliminating any bulky double-pill floating wrappers on mobile.",
+    "In Hero.jsx, straighten the receipt illustration on desktop (remove rotate-[3deg] and hover tilt) and completely hide it on mobile (`hidden lg:block`). Shift the hero copy slightly upward.",
+    "Implement the Real-time Cashback & Gift Card Disbursement updating panel below the hero text with fallback '₹2,29,310+' (animating up on load) and 'Updating Shortly' for gift cards, editable via admin.",
+    "Redesign HowYuktiCartWorks.jsx into a complete 2D circular diagram: concentric rings without intersection, 5 interactive step nodes, and center step coin.",
+    "In BrandsShowcase.jsx and GiftCardArt.jsx, ensure brand logos fill their bordered containers cleanly rather than appearing as a tiny square in a rectangle.",
+    "In BrandsAdmin.jsx and MediaUploadField.jsx, ensure full Add/Edit/Delete brand workflows are supported, and explicitly display recommended pixel dimensions (e.g. 1600x900 for art, 400x400 for logo) in all media uploaders.",
+    "Wire all Footer links to real functional pages: /about, /contact, /help, /faqs, /report-issue, and all legal policy routes. Connect Contact Us & Report an Issue to a support ticket system in backend/admin plus WhatsApp support.",
+    "Add Breadcrumb navigation across secondary pages (Brands, Store, Wallet, About, Contact, Help, FAQs, Policies).",
+    "Refine RedirectScreen.jsx with high visual differentiation between YuktiCart and Brand logos, 'You are being redirected to...', and CashKaro-style tracking timeframe notice (configurable in admin with fallback '48 - 72 hours')."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition (e.g. `transition: all`). Always add transitions for specific interactive elements like button, input excluding transforms.",
+    "You MUST NOT center align the app container (no `.App { text-align: center; }`).",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, custom cursors, selection states, and loading animations separate good from extraordinary.",
+    "Main agent relies on image URLs provided. Never use placeholder URLs.",
+    "All interactive and key informational elements MUST include a `data-testid` attribute."
+  ]
+}
